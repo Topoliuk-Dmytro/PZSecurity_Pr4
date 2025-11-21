@@ -1,0 +1,6 @@
+Hello World!
+Це тестовий файл для перевірки роботи системи шифрування DES.
+This is a test file for DES encryption system verification.
+1234567890
+!@#$%^&*()
+
